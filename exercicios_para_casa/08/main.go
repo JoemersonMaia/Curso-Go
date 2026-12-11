@@ -12,5 +12,4 @@ func main() {
 	fmt.Scanf("%s", &snome)
 	cnome = append(cnome, fnome, snome)
 	fmt.Println(cnome)
-
 }
