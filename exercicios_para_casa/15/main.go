@@ -7,7 +7,15 @@ func main() {
 	fmt.Println("informe um numero")
 	fmt.Scanf("%d", &n)
 
-	if n%n == 0 {
+	primo := n > 1
+	for i := 2; i*i <= n; i++ {
+		if n%i == 0 {
+			primo = false
+			break
+		}
+	}
+
+	if primo {
 		fmt.Println("numero primo")
 	} else {
 		fmt.Println("numero nao primo")
