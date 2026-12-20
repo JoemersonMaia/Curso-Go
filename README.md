@@ -1,7 +1,5 @@
 🐹 Curso de Go — Do Hello World às Goroutines
 
-Mostrar imagem Mostrar imagem Mostrar imagem
-
 Repositório com tudo o que programei durante um curso de Go: 14 módulos de aulas, 45 exercícios e um desafio final com programação concorrente. São 82 programas em Go, do primeiro Hello, World até workers, canais e sync.WaitGroup.
 
 📑 Sumário
